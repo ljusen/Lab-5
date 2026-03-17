@@ -1,0 +1,85 @@
+﻿* {
+    font-family: 'Helvetica Neue', Arial, Helvetica, sans-serif;
+    background-color: #191414;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+*:focus {
+    outline: none;
+}
+
+h1 {
+    color: #FFFFFF;
+    font-size: 4vw;
+}
+
+h2 {
+    font-size: 2vh;
+    padding: 2%;
+}
+
+#recForm {
+    background-color: #262121;
+    border-radius: 10px;
+    height: 50vh;
+    width: 40vw;
+    margin: auto;
+    padding: 10vw;
+}
+
+#recForm * {
+    background-color: #262121;
+    margin: auto;
+}
+
+#formInput {
+    border: none;
+    border-bottom: solid #b8b3b3;
+    width: 80%;
+    height: 10%;
+    color: #FFFFFF;
+    font-size: 3vh;
+}
+
+#formInput {
+    color: #b8b3b3;
+}
+
+#submitButtons {
+    position: relative;
+    top: 1vh
+}
+
+#submitButtons div {
+    height: 6vh;
+    width: 15vw;
+    position: absolute;
+    margin: 0;
+}
+
+#submitButtons div button {
+    height: inherit;
+    width: inherit;
+    border: none;
+    background-color: #1de954;
+    font-size: 2vh;
+    color: #000000;
+}
+
+#submitButtons div, #submitButtons div button {
+    border-radius: 10vw;
+}
+
+#submitButtons div:hover button{
+    background-color: #15ad3e;
+}
+
+#submitButtons #artistSubmit {
+    right: 21vw;
+}
+
+
+#submitButtons #songSubmit {
+    left: 21vw;
+}
